@@ -1,3 +1,4 @@
+![Path of the Ninja](http://vermont.am.possibleworldwide.com/~jramirez/path.jpg)
 ## Basics
 
 Ide..
