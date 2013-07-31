@@ -5,7 +5,7 @@ books confluence
 
 ## HTML
 
-[Standards](https://github.com/freudgroup/freudcs/wiki/Standards_HTML)
+[Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
 - Guide (books, videos, links)
 - Goals
 - Test
