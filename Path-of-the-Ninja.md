@@ -29,6 +29,8 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 4- Best Practices:
 
+* [30 HTML Best Practices](http://net.tutsplus.com/tutorials/html-css-techniques/30-html-best-practices-for-beginners/)
+
 * Validate HTML: [W3 Validator](http://validator.w3.org/)
 
 * Compress PNG Files: [TinyPNG](http://tinypng.org/)
