@@ -1,5 +1,5 @@
 ![Path of the Ninja](http://vermont.am.possibleworldwide.com/~jramirez/path.jpg)
-## Intro
+## Before you start
 
 Welcome warrior, this is a guide that will help you to reach the basic level of a Client-Side Ninja. Follow the path by completing the books and tutorials we recommend.
 
