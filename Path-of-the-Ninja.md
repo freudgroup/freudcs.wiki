@@ -23,6 +23,8 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 * Interactive Tutorial: [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
 
+2. Client 
+
 - Goals
 - Test
 
@@ -36,6 +38,8 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 ## JS / JQUERY
 
 [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
+
+[Maintainable JavaScript] (http://shop.oreilly.com/product/0636920025245.do)
 - Guide (books, videos, links)
 - Goals
 - Test
