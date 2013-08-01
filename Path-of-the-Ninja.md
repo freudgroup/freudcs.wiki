@@ -25,6 +25,7 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 2- Be sure to learn the [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
 
+3- Key things to learn before moving to the next steps: Semantics, Hierarchy, Structure
 
 ## CSS / SASS
 
