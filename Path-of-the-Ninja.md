@@ -29,6 +29,8 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 4- Best Practices:
 
+* Validate HTML: [W3 Validator](http://validator.w3.org/)
+
 * Compress PNG Files: [TinyPNG](http://tinypng.org/)
 
 ## CSS / SASS
