@@ -5,8 +5,9 @@ Welcome warrior, this is a guide that will help you to reach the basic level of 
 
 [Sublime Text](http://www.sublimetext.com/) and [Aptana](http://www.aptana.com/) are the most used IDEs, but you are free to use any weapon you like, just remember to set the 4 spaces Indent Standard:
 
-http://www.sublimetext.com/docs/2/indentation.html
-http://aptanastudio.tenderapp.com/discussions/suggestions/261-unset-insert-spaces-for-tabs-as-the-default-configuration-and-set-tab-width-to-4
+[Setting 4 spaces indent on Sublime](http://www.sublimetext.com/docs/2/indentation.html)
+
+[Setting 4 spaces indent on Aptana](http://aptanastudio.tenderapp.com/discussions/suggestions/261-unset-insert-spaces-for-tabs-as-the-default-configuration-and-set-tab-width-to-4)
 
 ## HTML
 
