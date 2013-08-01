@@ -3,6 +3,8 @@
 
 Welcome warrior, this is a guide that will help you to reach the basic level of a Client-Side Ninja. Follow the path by completing the books and tutorials we recommend.
 
+Everyone has different ways to learn, that's why we give video, web and book resources, feel free to choose the one you like better.
+
 [Sublime Text](http://www.sublimetext.com/) and [Aptana](http://www.aptana.com/) are the most used IDEs, but you are free to use any weapon you like, just remember to set the 4 spaces Indent Standard:
 
 [Setting 4 spaces indent on Sublime](http://www.sublimetext.com/docs/2/indentation.html)
@@ -12,7 +14,13 @@ Welcome warrior, this is a guide that will help you to reach the basic level of 
 ## HTML
 
 [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
-- Guide (books, videos, links)
+
+1. HTML Basics:
+
+Video Tutorial: [Lynda HTML Essential Training] (http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ahtml%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+
+Web Tutorial: [w3schools](http://www.w3schools.com/html/default.asp)
+
 - Goals
 - Test
 
