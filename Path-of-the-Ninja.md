@@ -13,7 +13,7 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 ## HTML
 
-[Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
+
 
 1. HTML Basics:
 
@@ -23,7 +23,7 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 * Interactive Tutorial: [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
 
-2. Client 
+2. Be sure to learn the [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
 
 - Goals
 - Test
