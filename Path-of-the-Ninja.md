@@ -5,11 +5,31 @@ Welcome warrior, this is a guide that will help you to reach the basic level of 
 
 Everyone has different ways to learn, that's why we give video, web and/or book resources, feel free to choose the one you like better.
 
+## Table of contents
+
+* [IDE] (#ide)
+* [HTML] (#html)
+* [CSS] (#css)
+* [Javascript] (#javascript)
+* [SASS] (#sass-and-compass)
+* [jQuery] (#jquery)
+* [requireJs] (#requirejs)
+
+***
+
+## IDE
+
 [Sublime Text](http://www.sublimetext.com/) and [Aptana](http://www.aptana.com/) are the most used IDEs, but you are free to use any weapon you like, just remember to set the 4 spaces Indent Standard:
 
 [Setting 4 spaces indent on Sublime](http://www.sublimetext.com/docs/2/indentation.html)
 
 [Setting 4 spaces indent on Aptana](http://aptanastudio.tenderapp.com/discussions/suggestions/261-unset-insert-spaces-for-tabs-as-the-default-configuration-and-set-tab-width-to-4)
+
+http://blog.alexmaccaw.com/sublime-text
+
+
+***
+
 
 ## HTML
 
@@ -104,47 +124,77 @@ Please subscribe or follow the next people to keep updated:
 * blabla
 
 
+
+***
+
 ## SASS and Compass
-### Introduction:
+
+### Introduction
+
 ### Goals
+
 ### Resources
 * Video tutorial
 * Books
 * Online
+
 ### Standard
+
 ### Test
+
 ### Best Practices
+
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
 * blabla
 * blabla
+
+
+***
 
 
 ## jQuery
-### Introduction:
+
+### Introduction
+
 ### Goals
+
 ### Resources
 * Video tutorial
 * Books
 * Online
+
 ### Standard
+
 ### Test
+
 ### Best Practices
+
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
 * blabla
 * blabla
 
+
+***
+
 ## RequireJs
-### Introduction:
+
+### Introduction
+
 ### Goals
+
 ### Resources
 * Video tutorial
 * Books
 * Online
+
 ### Standard
+
 ### Test
+
 ### Best Practices
+
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
 * blabla
