@@ -56,17 +56,26 @@ We recommend the following resources to be a Javascript Master, but please be su
 ### Goals
     * First learn the **basic knowledge** resources, then you can check the **Advance Resources** that are optional
  
+### Resources
 * Video tutorial:
 * Books:
     * Basic knowledge: 
           You can use [The Good Parts] (http://shop.oreilly.com/product/9780596517748.do) or Eloquent [JavaScript] (http://www.amazon.com/gp/product/1593272820?ie=UTF8&tag=marijhaver-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1593272820)
     * Advance: [Javascript Patterns] (http://shop.oreilly.com/product/9780596806767.do)
 * Web tutorial:
-    * Basic knowledge: [Eloquent JavaScript] (http://eloquentjavascript.net/contents.html)
+    * Basic knowledge [Eloquent JavaScript] (http://eloquentjavascript.net/contents.html)
     * Advance: [Javascript Patterns (Advance)] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
+### Standart
+* [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
 
-- Test
+### Test
 
-[Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
+### Keep updated:
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
+
+### Best Practices
+
 [Maintainable JavaScript] (http://shop.oreilly.com/product/0636920025245.do)
