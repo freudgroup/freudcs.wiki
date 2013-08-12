@@ -23,11 +23,11 @@ Key things you have learn before moving to the CSS module: [Semantics](http://di
     * [Lynda HTML Essential Training] (http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ahtml%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
 * Books
 * Online
-    * [w3schools](http://www.w3schools.com/html/default.asp)
+    * [w3schools] (http://www.w3schools.com/html/default.asp)
     * [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
 
 ### Standard
-    * [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
+* [Client-Side Standards] (https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
 
 ### Test
 
