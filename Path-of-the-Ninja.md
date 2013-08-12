@@ -14,42 +14,54 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 ## HTML
 
 
-
-1- HTML Basics: (you can choose just one tutorial)
-
-* Video Tutorial: [Lynda HTML Essential Training] (http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ahtml%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
-
-* Web Tutorial: [w3schools](http://www.w3schools.com/html/default.asp)
-
-* Interactive Tutorial: [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
-
-2- Key things to learn before moving to the next steps: [Semantics](http://diveintohtml5.info/semantics.html), [Hierarchy](http://www.htmlgoodies.com/beyond/article.php/3681551/The-HTML-Hierarchy-Thinking-Inside-the-Box.htm)
-
-3- Be sure to learn the [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
-
-4- Best Practices:
-
+### Introduction:
+### Goals
+Key things you have learn before moving to the CSS module: [Semantics](http://diveintohtml5.info/semantics.html), [Hierarchy](http://www.htmlgoodies.com/beyond/article.php/3681551/The-HTML-Hierarchy-Thinking-Inside-the-Box.htm)
+### Resources
+* Video tutorial: 
+    * [Lynda HTML Essential Training] (http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ahtml%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+* Books
+* Online
+    * [w3schools](http://www.w3schools.com/html/default.asp)
+    * [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
+### Standard
+    * [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
+### Test
+### Best Practices
 * [30 HTML Best Practices](http://net.tutsplus.com/tutorials/html-css-techniques/30-html-best-practices-for-beginners/)
-
 * Validate HTML: [W3 Validator](http://validator.w3.org/)
-
 * Compress PNG Files: [TinyPNG](http://tinypng.org/)
-
-5- Test (Coming Soon!)
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
 
 ***
 
 ## CSS / SASS
 
-[Standards](https://github.com/freudgroup/freudcs/wiki/Standards-CSS-SASS)
-- Guide (books, videos, links)
-- Goals
-- Test
+### Introduction:
+### Goals
+### Resources
+* Video tutorila
+* Books
+* Online
+### Standard
+* [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-CSS-SASS)
+### Test
+### Best Practices
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
+
+
+
 
 ***
 
 ## JS
-### Introduction:
+### Introduction
 
 We recommend the following resources to be a Javascript Master, but please be sure to understand and manage all the topics on the Goals to proceed with the next module.
 
@@ -62,20 +74,20 @@ We recommend the following resources to be a Javascript Master, but please be su
     * Basic knowledge: 
           You can use [The Good Parts] (http://shop.oreilly.com/product/9780596517748.do) or Eloquent [JavaScript] (http://www.amazon.com/gp/product/1593272820?ie=UTF8&tag=marijhaver-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=1593272820)
     * Advance: [Javascript Patterns] (http://shop.oreilly.com/product/9780596806767.do)
-* Web tutorial:
+* Online:
     * Basic knowledge [Eloquent JavaScript] (http://eloquentjavascript.net/contents.html)
     * Advance: [Javascript Patterns (Advance)] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
-### Standart
+### Standard
 * [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
 
 ### Test
 
-### Keep updated:
-Please subscribe or follow the next people to keep updated:
-* blabla
-* blabla
-
 ### Best Practices
 
 [Maintainable JavaScript] (http://shop.oreilly.com/product/0636920025245.do)
+
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
