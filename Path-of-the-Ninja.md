@@ -7,7 +7,7 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 ## Table of contents
 
-* [IDE] (#ide)
+* [IDE] (/Path-of-the-Ninja#ide)
 * [HTML] (#html)
 * [CSS] (#css)
 * [Javascript] (#javascript)
