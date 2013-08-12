@@ -102,3 +102,50 @@ We recommend the following resources to be a Javascript Master, but please be su
 Please subscribe or follow the next people to keep updated:
 * blabla
 * blabla
+
+
+## SASS and Compass
+### Introduction:
+### Goals
+### Resources
+* Video tutorial
+* Books
+* Online
+### Standard
+### Test
+### Best Practices
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
+
+
+## jQuery
+### Introduction:
+### Goals
+### Resources
+* Video tutorial
+* Books
+* Online
+### Standard
+### Test
+### Best Practices
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
+
+## RequireJs
+### Introduction:
+### Goals
+### Resources
+* Video tutorial
+* Books
+* Online
+### Standard
+### Test
+### Best Practices
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
