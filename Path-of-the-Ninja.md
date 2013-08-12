@@ -45,7 +45,7 @@ Please subscribe or follow the next people to keep updated:
 
 ***
 
-## CSS / SASS
+## CSS
 
 ### Introduction
 
@@ -71,14 +71,14 @@ Please subscribe or follow the next people to keep updated:
 
 ***
 
-## JS
+## Javascript
 ### Introduction
 
 We recommend the following resources to be a Javascript Master, but please be sure to understand and manage all the topics on the Goals to proceed with the next module.
 
 ### Goals
-    * First learn the **basic knowledge** resources, then you can check the **Advance Resources** that are optional
- 
+* First learn the **basic knowledge** resources, then you can check the **Advance Resources** that are optional
+
 ### Resources
 * Video tutorial:
 * Books:
