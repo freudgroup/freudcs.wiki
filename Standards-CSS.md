@@ -58,6 +58,6 @@ Screen reader users often navigate by page headings (h1 - h6), so make sure a he
 * Test a representative set of your pages in WAVE (http://wave.webaim.org/) for guidance on where accessibility improvements may be necessary.
 
 ## Project Budget Permitting
-As a project's budget permits, set focus to the beginning of a content area that changes upon a user's request. For instance, if the user selects a tab in a tabbed module, set the focus to the beginning of the content for that tab with 'document.getElementById(elementId).focus();'. (NOTE: If you set 'tabindex="- 1"'' on an element, it won't become part of the page's tabbing order, but you can set focus to it.) Also allow the user to back- and forward-Tab out of a tabbed module's content and jump to the next logical spot in the page, such as the previous or next tab link.
+As a project's budget permits, set focus to the beginning of a content area that changes upon a user's request. For instance, if the user selects a tab in a tabbed module, set the focus to the beginning of the content for that tab with `document.getElementById(elementId).focus();`. (NOTE: If you set `tabindex = "- 1"` on an element, it won't become part of the page's tabbing order, but you can set focus to it.) Also allow the user to back- and forward-Tab out of a tabbed module's content and jump to the next logical spot in the page, such as the previous or next tab link.
 
 As a project's budget permits, allow users to both Tab past and Enter into informational overlays.
