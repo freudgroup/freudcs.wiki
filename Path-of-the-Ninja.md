@@ -8,13 +8,13 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 ## Table of contents
 
 * [IDE] (Path-of-the-Ninja#ide)
-* [HTML] (#html)
-* [CSS] (#css)
-* [Javascript] (#javascript)
-* [SASS] (#sass-and-compass)
-* [jQuery] (#jquery)
-* [requireJs] (#requirejs)
-* [Grunt] (#grunt)
+* [HTML] (Path-of-the-Ninja#html)
+* [CSS] (Path-of-the-Ninja#css)
+* [Javascript] (Path-of-the-Ninja#javascript)
+* [SASS] (Path-of-the-Ninja#sass-and-compass)
+* [jQuery] (Path-of-the-Ninja#jquery)
+* [requireJs] (Path-of-the-Ninja#requirejs)
+* [Grunt] (Path-of-the-Ninja#grunt)
 
 ***
 
