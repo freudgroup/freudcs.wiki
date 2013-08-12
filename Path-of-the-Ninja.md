@@ -14,6 +14,7 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 * [SASS] (#sass-and-compass)
 * [jQuery] (#jquery)
 * [requireJs] (#requirejs)
+* [Grunt] (#grunt)
 
 ***
 
@@ -179,6 +180,31 @@ Please subscribe or follow the next people to keep updated:
 ***
 
 ## RequireJs
+
+### Introduction
+
+### Goals
+
+### Resources
+* Video tutorial
+* Books
+* Online
+
+### Standard
+
+### Test
+
+### Best Practices
+
+### Keep Updated
+Please subscribe or follow the next people to keep updated:
+* blabla
+* blabla
+
+
+***
+
+## Grunt
 
 ### Introduction
 
