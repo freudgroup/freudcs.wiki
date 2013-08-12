@@ -7,3 +7,5 @@ Welcome to the freudcs wiki!
 [Standards HTML](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
 
 [Standards Javascript jQuery](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
+
+[Research and Development](https://github.com/freudgroup/freudcs/wiki/R-&-D)
