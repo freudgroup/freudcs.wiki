@@ -13,10 +13,11 @@ Everyone has different ways to learn, that's why we give video, web and/or book 
 
 ## HTML
 
+### Introduction
 
-### Introduction:
 ### Goals
 Key things you have learn before moving to the CSS module: [Semantics](http://diveintohtml5.info/semantics.html), [Hierarchy](http://www.htmlgoodies.com/beyond/article.php/3681551/The-HTML-Hierarchy-Thinking-Inside-the-Box.htm)
+
 ### Resources
 * Video tutorial: 
     * [Lynda HTML Essential Training] (http://www.lynda.com/HTML-tutorials/HTML-Essential-Training-2012/99326-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ahtml%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
@@ -24,14 +25,20 @@ Key things you have learn before moving to the CSS module: [Semantics](http://di
 * Online
     * [w3schools](http://www.w3schools.com/html/default.asp)
     * [Codecademy Web Fundamentals] (http://www.codecademy.com/tracks/web)
+
 ### Standard
     * [Client-Side Standards](https://github.com/freudgroup/freudcs/wiki/Standards-HTML)
+
 ### Test
+
 ### Best Practices
+
 * [30 HTML Best Practices](http://net.tutsplus.com/tutorials/html-css-techniques/30-html-best-practices-for-beginners/)
 * Validate HTML: [W3 Validator](http://validator.w3.org/)
 * Compress PNG Files: [TinyPNG](http://tinypng.org/)
+
 ### Keep Updated
+
 Please subscribe or follow the next people to keep updated:
 * blabla
 * blabla
@@ -40,22 +47,26 @@ Please subscribe or follow the next people to keep updated:
 
 ## CSS / SASS
 
-### Introduction:
+### Introduction
+
 ### Goals
+
 ### Resources
-* Video tutorila
+* Video tutorial
 * Books
 * Online
+
 ### Standard
 * [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-CSS-SASS)
+
 ### Test
+
 ### Best Practices
+
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
 * blabla
 * blabla
-
-
 
 
 ***
