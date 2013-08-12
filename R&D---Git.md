@@ -1,1 +1,0 @@
-Easy free tutorial to start http://www.codeschool.com/courses/try-git
