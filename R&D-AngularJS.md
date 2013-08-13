@@ -2,6 +2,6 @@
 
 [AngularJS Best Practices](http://www.jacopretorius.net/2013/07/angularjs-best-practices.html)
 
-[Book "AngularJS in 60 Minutre"](http://fastandfluid.com/publicdownloads/AngularJSIn60MinutesIsh_DanWahlin_May2013.pdf)
+[PDF for "AngularJS in 60 Minutre"](http://fastandfluid.com/publicdownloads/AngularJSIn60MinutesIsh_DanWahlin_May2013.pdf) [and video](http://www.youtube.com/watch?v=i9MHigUZKEM)
 
 [SVG with AngularJS](http://gaslight.co/blog/angular-backed-svgs)
