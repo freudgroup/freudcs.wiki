@@ -1,47 +1,26 @@
+# Coding Standards
 
+* Always place a semi-colon at the end of a line.
+* Remember to declare each local variable with var so as not to make it global.
+* All variables should be declared at the beginning of a function.
+* Use the literal syntax to declare each Array and Object.
 
-# JS Docs
-
-Below are samples of usage as taken from http://jsdoc.sourceforge.net/#usage (please ignore the JS itself). Please see the JSDoc site and particularly http://jsdoc.sourceforge.net/#tagref site for more details.
-
-    /**
-     * Shape is an abstract base class. It is defined simply
-     * to have something to inherit from for geometric
-     * subclasses
-     * @constructor
-     */
-    function Shape(color) {
-        this.color = color;
-    }
-
-    // Bind the Shape_getColor method to the Shape class
-    Shape.prototype.getColor = Shape_getColor;
-
-3. Always place a semi-colon at the end of a line.
-4. Remember to declare each local variable with var so as not to make it global.
-5. All variables should be declared at the beginning of a function.
-6. Use the literal syntax to declare each Array and Object.
-
-Examples:
+***
 
     var someArray = [];
     var someObject = {};
 
-Array should only be used for a numerically indexed array. Use an Object for associative arrays (key/value pairs).
-Define each constant using all caps, separating each word with an underscore. For instance, var THIS_IS_A_CONSTANT = "some value";
-Commenting
-One should be liberal with commenting ones code without fear of impacting file size, as comments will be stripped from JS files that are deployed minified. Quality comments will help all developers -- including the code's originator -- understand, improve and debug code.
+* Array should only be used for a numerically indexed array. Use an Object for associative arrays (key/value pairs).
+* Define each constant using all caps, separating each word with an underscore.
+
+***
+
+    var THIS_IS_A_CONSTANT = "some value";
+
+# Commenting
+One should be liberal with commenting ones code without fear of impacting file size, as comments will be stripped from JS files that are deployed minified. Quality comments will help all developers _including the code's originator_ understand, improve and debug code.
 
 JavaScript should be commented in accordance with the JSDoc (http://jsdoc.sourceforge.net/) conventions. Inspired by Javadoc, JSDoc generates documentation of JavaScript code based on its comments. The basic syntax is:
-
-     /**
-     * A slash and two stars start a comment, while
-     * a single star and slash end it. JSDoc has
-     * several '@'-prefixed attributes, such as,
-     * @constructor
-     */
-
-Below are samples of usage as taken from http://jsdoc.sourceforge.net/#usage (please ignore the JS itself). Please see the JSDoc site and particularly http://jsdoc.sourceforge.net/#tagref site for more details.
 
     /**
      * Shape is an abstract base class. It is defined simply
@@ -55,7 +34,6 @@ Below are samples of usage as taken from http://jsdoc.sourceforge.net/#usage (pl
 
     // Bind the Shape_getColor method to the Shape class
     Shape.prototype.getColor = Shape_getColor;
-
 
     /**
      * Get the name of the color for this shape
@@ -65,12 +43,17 @@ Below are samples of usage as taken from http://jsdoc.sourceforge.net/#usage (pl
         return this.color;
     }
 
-#NameSpacing
-Each namespace should be "ClientName". For instance, code that is part of our library should use the "Schematic" namespace. On the other hand, if we were to develop a new function as part of a project for Bubblicious, then the namespace would be based on the client name (though perhaps not verbatim). This is defined during Architecture, at which time the client should be asked if they have a preferred namespace before we determine one on our own.
+More info:
+* http://es.wikipedia.org/wiki/JSDoc
+* http://usejsdoc.org/
+* https://developers.google.com/closure/compiler/docs/js-for-compiler?hl=es&csw=1#tags
+
+# NameSpacing
+Each namespace should be "ClientName". For instance, code that is part of our library should use the "FreudCS" namespace. On the other hand, if we were to develop a new function as part of a project for Bubblicious, then the namespace would be based on the client name (though perhaps not verbatim). This is defined during Architecture, at which time the client should be asked if they have a preferred namespace before we determine one on our own.
 
 The namespace should be defined using:
 
-    var project = window.project || {};
+    var FreudCS = window.FreudCS || {};
 
 ## Problems with global variables or functions.
 
@@ -88,7 +71,7 @@ This can be easily be overwritten by other person if he/she accidentally uses th
 **Code Fragility:** when a lot of code lies on the usage of global variables or functions, that code is highly coupled to the environment, so if by any reason the state of the environment changes, a lot of lines of codes would break. In javascript the likelihood that the state of the globals changes is even higher because any function can change the values of any global element.
 Using the same function as above, the result could potentially be different in many cases depending on the moment that the function is called or if the global variable was changed by some code someone create a hundred lines after ours. In contrast the following function is not coupled to the environment therefore its result is more predictable and testable:
 
-    function printColor(color){
+    function printColor(color) {
         console.log(color);
     }
 
