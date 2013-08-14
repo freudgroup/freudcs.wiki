@@ -1,6 +1,17 @@
 # Coding Standards
 
-* Always place a semi-colon at the end of a line.
+* Always place a semi-colon at the end of a line. The interpreter might show unexpected results if the comma is ommited in certain cases. For example:
+***
+
+    function getPerson(){
+        return 
+            { name: 'John'
+            age: '16'
+        };
+    }
+
+would return undefined instead of the object that is expected. This is due that javascript inserts an implicit comma just after the return statement.  
+ 
 * Remember to declare each local variable with var so as not to make it global.
 * All variables should be declared at the beginning of a function.
 * Use the literal syntax to declare each Array and Object.
