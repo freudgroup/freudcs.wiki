@@ -5,12 +5,12 @@
 
     function getPerson() {
         return 
-            { name: 'John'
+            { name: 'John',
             age: '16'
-        };
+            };
     }
 
-.  
+
  
 * Remember to declare each local variable with var so as not to make it global.
 * All variables should be declared at the beginning of a function.
