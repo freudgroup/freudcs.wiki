@@ -1,6 +1,7 @@
 # Coding Standards
 
 * Always place a semi-colon at the end of a line. The interpreter might show unexpected results if the comma is ommited in certain cases. In the following example the function would return undefined instead of the object that is expected. This is due that javascript inserts an implicit comma just after the return statement For example:
+
 ***
 
     function getPerson() {
