@@ -1,63 +1,169 @@
-# Browsers
-Below is a list of what a project typically requires for browser compliance. ** Please note, though, that the exact requirements are set on a project-by-project basis, so the project's requirements supersede the list below in all cases. ** We advocate a Graded Browser approach where appropriate.
+Commenting
+Each CSS file should begin with a brief description of its purpose in the format shown below.
 
-	IE 8-10
-	Firefox (latest version)
-	Chrome (latest version)
-	Safari (latest version)
+The description should be followed by a Table of Contents that lists the major sections of the file.
 
-# Indentation
-Code indentation should be done with a single, hard tab. Please configure your IDE to convert tabs to spaces (4 spaces), this way it doesn't cause conflict between Unix/Win systems when using a versioning system like svn or git.
+/* ------------------------ */
+/* ---- GLOBAL STYLING ---- */
+/* ------------------------ *
+ 
+** <Client Name>
+*   <Project Name>
+ 
+** TOC 
+    1. CSS Reset
+    2. General
+    3. Header
+    4. Footer
+    5. Content */
+Major sections within a file should be commented in the following format. Two lines should 
 
-# Accessibility
+separate the end of one section and the comment header for the next.
 
-## WCAG 2.0
-Each project should conform with the WCAG 2.0 Level AA success criteria that are under Schematic's control to enforce and which the budget supports.
+/* 1. MASTHEAD
+------------------------------------------------ */
+#masthead { 
+    width: 960px; 
+}
+ 
+#nav { 
+    width: 700px; 
+    margin-top: 20px; 
+}
+ 
+/* 2. FOOTER
+------------------------------------------------ */
+#footer { 
+    background: #ccc; 
+}
+b-section of a major section should be commented in the following format.
 
-**References:**
+/* ::::: Section Name ::::: */
+Semantics
+Always use meaningful class names, semantically related, not associated with the properties. Try to avoid using #IDs, You can always put a class equal to the ID. Use either camelCase or dash-separated, but choose one and only one throughout the entire project.
 
-W3C WCAG Docs
-WCAG 2.0 - http://www.w3.org/TR/WCAG20/
-How to Meet WCAG 2.0 - http://www.w3.org/WAI/WCAG20/quickref/
-Techniques for WCAG 2.0 - http://www.w3.org/TR/WCAG20-TECHS/
+.news-feed {
+        font:italic bold 12px/30px Georgia, serif;
+    }
+Rule Format
+Each rule should be formatted as shown below with a space before the opening curly brace, each property and value pair on its own line, one hard tab to indent each property and value pair, a space after the colon, a semi-colon after all declarations, and the closing curly brace flush-left. Rules should be separated by an empty line (rather than butting up against each other).
 
-### Comparison of WCAG 1.0 to WCAG 2.0
-For those more familiar with WCAG 1.0, this comparison of 1.0 and 2.0 checkpoints may be helpful to get an understanding of WCAG 2.0. http://www.w3.org/WAI/WCAG20/from10/comparison/
+#content { 
+    width: 600px;
+    border: 2px solid #9c0000;
+    background-color: #eee; 
+}
+ 
+#footer { 
+    color: #fff;
+    padding: 15px 20px;
+    background: #666; 
+}
+Miscellaneous
+HTML element names should be in all lowercase. For example:
+ul { 
+    border: 1px solid #ccc;
+}
+Instead of:
 
-### WebAIM's WCAG 2.0 Checklist for HTML documents
-WebAIM's Checklist provides their "interpretation of WCAG guidelines and success criteria and their own recommended techniques for satisfying those success criteria." In short, it's a little easier to digest than the WCAG descriptions, but it's not part of W3C's recommendations. So, use it as a guide only – the checklist is not an official means to meet conformance with WCAG. http://webaim.org/standards/wcag/checklist
+UL { 
+    border: 1px solid #ccc;
+}
+Use hex color values instead of color names, i.e. #fff instead of white.
+Hex values should be expressed in all lowercase as shown in the example above.
+- Use shorthand notation whenever possible, for example:
 
-### Baseline Accessibility Requirements for Projects
-Most WCAG 2.0 success criteria are met through best practices such as rich, consistent semantics, consistent heading hierarchy, and progressive enhancement. The following are requirements that are often overlooked accidentally:
+ul {
+    margin: 0 10px;
+}
+Instead of:
 
-## Skip Menu
-Include a "Skip main navigation" link at the top that is hidden off-screen, but which displays when it gains focus. Use the skip class below to achieve this. Include other "skip" links as appropriate, such as for skipping secondary navigation, too. When appropriate, include language in the link that conveys where the user is skipping to within the page.
+ul {
+    margin: 0 10px 0 10px;
+}
+Reset
+Eric Meyer's CSS Reset should be placed at the beginning of a project's global style sheet. Be sure to use the latest version posted at http://meyerweb.com/eric/tools/css/reset/. A developer can use his/her discretion to truncate the reset if the project doesn't require all of the rules. For instance, if you are certain the project won't ever have applet or table elements, those rules could be removed.
 
-	.skip a {
-	    position: absolute;
-	    left: -9999px;
-	    top: auto;
-	    width: 1px;
-	    height: 1px;
-	    overflow: hidden;
-	} 
-	 
-	.skip a:focus {
-	    position: static;
-	    width: auto;
-	    height: auto;
-	}
+IE
+Due to browser differences, it is sometimes necessary to provide different CSS to IE. The most future-proof way to do this is to have an IE-only CSS file or files, as is appropriate.
 
-Make sure you define an outline for 'a:focus' so keyboard users can see where they have tabbed to.
+Developers should use the /* @see ie.css */ notation in the non-IE CSS file to note each instance where a companion declaration exists in ie.css.
 
-## Heading Hierarchy
-Screen reader users often navigate by page headings (h1 - h6), so make sure a heading is present at each logical spot. However, don't use them for more granular pieces of content, such as product titles with a list of products. Of course, a heading is appropriate for the product title on a product detail page.
+Example:
 
-* Be mindful of source order in regards to screen readers and keyboard users.
-* Test the tabbing sequence of your pages (or a representative set if developing a lot of pages).
-* Test a representative set of your pages in WAVE (http://wave.webaim.org/) for guidance on where accessibility improvements may be necessary.
+#content {
+    float: right;
+    width: 450px; /\* @see ie.css \*/ 
+    padding-top: 5px;
+}
+CSS Hacks
+Always use conditional comments to include ie.css stylesheets
 
-## Project Budget Permitting
-As a project's budget permits, set focus to the beginning of a content area that changes upon a user's request. For instance, if the user selects a tab in a tabbed module, set the focus to the beginning of the content for that tab with `document.getElementById(elementId).focus();`. (NOTE: If you set `tabindex = "- 1"` on an element, it won't become part of the page's tabbing order, but you can set focus to it.) Also allow the user to back- and forward-Tab out of a tabbed module's content and jump to the next logical spot in the page, such as the previous or next tab link.
+<!-[if IE]> According to the conditional comment this is IE<br /> <![endif]-> 
+ 
+<!-[if IE 6]> According to the conditional comment this is IE 6<br /> <![endif]-> 
+ 
+<!-[if IE 7]> According to the conditional comment this is IE 7<br /> <![endif]-> 
+ 
+<!-[if IE 8]> According to the conditional comment this is IE 8<br /> <![endif]-> 
+ 
+<!-[if IE 9]> According to the conditional comment this is IE 9<br /> <![endif]-> 
+ 
+<!-[if gte IE 8]> According to the conditional comment this is IE 8 or higher<br /> <![endif]-> 
+ 
+<!-[if lt IE 9]> According to the conditional comment this is IE lower than 9<br /> <![endif]-> 
+ 
+<!-[if lte IE 7]> According to the conditional comment this is IE lower or equal to 7<br /> <![endif]-> 
+ 
+<!-[if gt IE 6]> According to the conditional comment this is IE greater than 6<br /> <![endif]-> 
+ 
+<!-[if !IE]> --> According to the conditional comment this is not IE<br /> <!- <![endif]-->
+Reference:
 
-As a project's budget permits, allow users to both Tab past and Enter into informational overlays.
+http://net.tutsplus.com/tutorials/html-css-techniques/quick-tip-how-to-target-ie6-ie7-and-ie8-uniquely-with-4-characters/
+
+http://www.quirksmode.org/css/condcom.html
+
+Image Replacement
+* Case when the image doesn't has transparency:
+
+HTML:
+
+<h1 class="technique-eight">
+ 
+    <span></span>CSS-Tricks
+ 
+</h1>
+CSS:
+
+h1.technique-eight {
+    width: 350px;
+    height: 75px;
+    position: relative;
+    overflow: hidden;
+}
+ 
+ 
+h1.technique-eight span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url("images/header-image.jpg");
+}
+* Case when the image has transparency:
+
+HTML:
+
+<h1 class="technique-three">CSS-Tricks</h1>
+CSS:
+
+h1.technique-three {
+    width: 350px;
+    height: 75px;
+    background: url("images/header-image.jpg");
+    text-indent: -9999px;
+}
+Source: CSS - Tricks * http://css-tricks.com/css-image-replacement/ (more techniques here)
