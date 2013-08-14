@@ -283,5 +283,8 @@ The try class of statements should have the following form:
 # continue Statement
 Avoid use of the continue statement. It tends to obscure the control flow of the function.
 
+# with Statement
+Don't. Decreases the performance when JS does variable lookup and pollutes the local scope with variables that where not declared at the beginning of the function. 
+
 # Bibliography
 Maintainable Javascript, by Nicholas Zakas
