@@ -46,6 +46,8 @@ A major section should be commented in the following format:
 * Try to avoid using #IDs, you can always put a class equal to the ID.
 * Use either camelCase or dash-separated, **but choose one and only one throughout the entire project**, we PREFER the use of dash-separated.
 
+***
+
     .news-feed {
         font:italic bold 12px/30px Georgia, serif;
     }
