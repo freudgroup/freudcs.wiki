@@ -17,9 +17,7 @@ The description should be followed by a Table of Contents that lists the major s
         4. Footer
         5. Content */
 
-Major sections within a file should be commented in the following format. Two lines should 
-
-separate the end of one section and the comment header for the next.
+Major sections within a file should be commented in the following format. Two lines should separate the end of one section and the comment header for the next.
 
     /* 1. MASTHEAD
     ------------------------------------------------ */
@@ -32,25 +30,36 @@ separate the end of one section and the comment header for the next.
         margin-top: 20px;
     }
     
+    
     /* 2. FOOTER
     ------------------------------------------------ */
     #footer {
         background: #ccc;
     }
 
-b-section of a major section should be commented in the following format.
+A major section should be commented in the following format:
 
     /* ::::: Section Name ::::: */
 
 # Semantics
-Always use meaningful class names, semantically related, not associated with the properties. Try to avoid using #IDs, You can always put a class equal to the ID. Use either camelCase or dash-separated, but choose one and only one throughout the entire project.
+* Always use meaningful class names, semantically related and not associated with the properties.
+* Try to avoid using #IDs, you can always put a class equal to the ID.
+* Use either camelCase or dash-separated, **but choose one and only one throughout the entire project**, we PREFER the use of dash-separated.
 
     .news-feed {
         font:italic bold 12px/30px Georgia, serif;
     }
 
 # Rule Format
-Each rule should be formatted as shown below with a space before the opening curly brace, each property and value pair on its own line, one hard tab to indent each property and value pair, a space after the colon, a semi-colon after all declarations, and the closing curly brace flush-left. Rules should be separated by an empty line (rather than butting up against each other).
+* Each rule should be formatted as shown below with a space before the opening curly brace
+* Each property and value pair on its own line
+* 4 spaces to indent each property and value pair
+* A space after the colon
+* A semi-colon after all declarations
+* The closing curly brace flush-left
+* Rules should be separated by an empty line (rather than butting up against each other).
+
+***
 
     #content {
         width: 600px;
