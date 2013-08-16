@@ -193,4 +193,8 @@ CSS:
         text-indent: -9999px;
     }
 
-Source: [CSS - Tricks](http://css-tricks.com/css-image-replacement/
+Source: [CSS - Tricks](http://css-tricks.com/css-image-replacement/)
+
+# Media Queries
+
+[CSS Tricks - Media Queries for Standard Devices](http://css-tricks.com/snippets/css/media-queries-for-standard-devices/)
