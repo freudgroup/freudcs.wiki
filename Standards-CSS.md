@@ -49,7 +49,7 @@ A major section should be commented in the following format:
 ***
 
     .news-feed {
-        font:italic bold 12px/30px Georgia, serif;
+        font: italic bold 12px/30px Georgia, serif;
     }
 
 # Rule Format
