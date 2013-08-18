@@ -319,6 +319,6 @@ For instance, do not do the following:
 Whenever possible, use JSMin or YUI Compressor and GZIP in combination with file concatenation or other minification/compression techniques, to speed up delivery of JavaScript file requests.
 
 ### Bibliography
-*Maintainable Javascript, by Nicholas Zakas
-*http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml#JavaScript_Language_Rules
-*http://javascript.crockford.com/code.html
+* Maintainable Javascript, by Nicholas Zakas
+* http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml#JavaScript_Language_Rules
+* http://javascript.crockford.com/code.html
