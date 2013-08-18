@@ -111,7 +111,7 @@ We recommend the following resources to be a Javascript Master, but please be su
     * Advance: [Javascript Patterns (Advance)] (http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 
 ### Standard
-* [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript-jQuery)
+* [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-Javascript)
 
 ### Test
 
