@@ -61,8 +61,7 @@ Key things you have learn before moving to the CSS module: [Semantics](http://di
 ### Keep Updated
 
 Please subscribe or follow the next people to keep updated:
-* blabla
-* blabla
+* [HTMl Weekly](http://html5weekly.com/)
 
 ***
 
@@ -73,9 +72,15 @@ Please subscribe or follow the next people to keep updated:
 ### Goals
 
 ### Resources
-* Video tutorial
-* Books
-* Online
+* Video tutorial:
+    * [CSS Core Concepts](http://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Core-Concepts/80435-2.html?srchtrk=index%3a5%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+    * [Page Layouts](http://www.lynda.com/Web-Interactive-CSS-training/CSS-Page-Layouts/86003-2.html?srchtrk=index%3a3%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+    * [Positioning best practices](http://www.lynda.com/CSS-tutorials/positioning-best-practices/47543-2.html?srchtrk=index%3a7%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2)
+* Books:
+    * [CSS: The Definitive Guide](http://www.amazon.com/dp/0596527330)
+    * [The Zen of CSS Design](http://www.amazon.com/dp/0321303474)
+* Online:
+    * [W3schools](http://www.w3schools.com/css/)
 
 ### Standard
 * [Standards](https://github.com/freudgroup/freudcs/wiki/Standards-CSS-SASS)
@@ -83,11 +88,12 @@ Please subscribe or follow the next people to keep updated:
 ### Test
 
 ### Best Practices
+* http://coding.smashingmagazine.com/2007/05/10/70-expert-ideas-for-better-css-coding/
 
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
-* blabla
-* blabla
+* [CSS Weekly](http://css-weekly.com/)
+* [CSS Tricks](http://css-tricks.com/)
 
 
 ***
@@ -121,10 +127,9 @@ We recommend the following resources to be a Javascript Master, but please be su
 
 ### Keep Updated
 Please subscribe or follow the next people to keep updated:
-* blabla
-* blabla
-
-
+* [Javascript Weekly Newsletter](http://javascriptweekly.com/)
+* [Web design weekly](http://web-design-weekly.com/)
+* [People](http://net.tutsplus.com/articles/web-roundups/30-developers-you-must-subscribe-to-as-a-javascript-junkie/)
 
 ***
 
