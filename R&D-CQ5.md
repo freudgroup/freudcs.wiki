@@ -17,3 +17,10 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 [Installing VLT to your proyect](http://daycq.blogspot.com/2012/02/installing-filevault-vlt.html) and an [article on how to change your PATH](http://hathaway.cc/2008/06/how-to-edit-your-path-environment-variables-on-mac-os-x/)
 
 [How to use VLT](http://dev.day.com/docs/en/crx/current/how_to/how_to_use_the_vlttool.html)
+
+# Working enviorment
+
+You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502/crx/de/index.jsp).
+
+[Setting up Eclipse] (http://dev.day.com/docs/v5_1/html-resources/cq5_guide_developer/ch04s02.html)
+
