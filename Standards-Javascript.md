@@ -282,6 +282,9 @@ JavaScript should be commented in accordance with the JSDoc (http://jsdoc.source
         return this.color;
     }
 
+Consider reading the following link to comment in your script modules if you are using any modular JavaScript loader such as [requirejs](http://www.requirejs.org/).
+* http://usejsdoc.org/howto-commonjs-modules.html
+
 More info:
 * http://es.wikipedia.org/wiki/JSDoc
 * http://usejsdoc.org/
