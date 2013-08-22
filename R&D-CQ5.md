@@ -11,13 +11,14 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 [Download and Start Working tutorial](http://dev.day.com/docs/en/cq/current/getting_started/download_and_startworking.html)
 
 [Videos that explain how CQ5 works](https://www.day.com/discover.html)
-* To modify the mentioned svn:eol-style property go to `~/.subversion/config`
 
 # VLT
 
-[Installing VLT to your proyect](http://daycq.blogspot.com/2012/02/installing-filevault-vlt.html) and an [article on how to change your PATH](http://hathaway.cc/2008/06/how-to-edit-your-path-environment-variables-on-mac-os-x/)
+[Installing VLT to your proyect](http://daycq.blogspot.com/2012/02/installing-filevault-vlt.html)
+* An article on [how to change your PATH](http://hathaway.cc/2008/06/how-to-edit-your-path-environment-variables-on-mac-os-x/)
 
 [How to use VLT](http://dev.day.com/docs/en/crx/current/how_to/how_to_use_the_vlttool.html)
+* To modify the mentioned svn:eol-style property go to `~/.subversion/config`
 
 # Working enviorment
 
