@@ -11,6 +11,7 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 [Download and Start Working tutorial](http://dev.day.com/docs/en/cq/current/getting_started/download_and_startworking.html)
 
 [Videos that explain how CQ5 works](https://www.day.com/discover.html)
+* To modify the mentioned svn:eol-style property go to `~/.subversion/config`
 
 # VLT
 
@@ -23,4 +24,3 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502/crx/de/index.jsp).
 
 [Setting up Eclipse] (http://dev.day.com/docs/v5_1/html-resources/cq5_guide_developer/ch04s02.html)
-
