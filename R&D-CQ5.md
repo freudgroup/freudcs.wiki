@@ -6,8 +6,6 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 
 [Developer Documents](http://dev.day.com/docs/en/cq/current.html)
 
-[First Steps for a developer](http://dev.day.com/docs/en/cq/current/getting_started/first_steps_for_developers.html)
-
 [Download and Start Working tutorial](http://dev.day.com/docs/en/cq/current/getting_started/download_and_startworking.html)
 
 [Videos that explain how CQ5 works](https://www.day.com/discover.html)
@@ -25,3 +23,13 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502/crx/de/index.jsp).
 
 [Setting up Eclipse] (http://dev.day.com/docs/v5_1/html-resources/cq5_guide_developer/ch04s02.html)
+
+# Development Tips and Notes
+
+[First Steps for a developer](http://dev.day.com/docs/en/cq/current/getting_started/first_steps_for_developers.html)
+
+[Blog with a couple of useful links] (http://cq.shishank.info/)
+
+[Adobe tips & tricks] (http://helpx.adobe.com/adobe-cq/using/tips-tricks.html)
+
+[Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
