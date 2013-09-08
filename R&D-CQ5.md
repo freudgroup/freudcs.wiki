@@ -32,4 +32,4 @@ You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502
 
 [Adobe tips & tricks] (http://helpx.adobe.com/adobe-cq/using/tips-tricks.html)
 
-[Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
+[Adobe Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
