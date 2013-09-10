@@ -43,3 +43,5 @@ Way to handle CSS and JS for a component or the entire project.
 http://experiencedelivers.adobe.com/cemblog/en/experiencedelivers/2012/12/clientlibs-explained-by-example.html
 
 http://dev.day.com/docs/en/cq/current/developing/clientlibs.html
+
+http://www.i-cubed.com/best-approaches-to-client-libraries-in-adobe-cq5-part-1/
