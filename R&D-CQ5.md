@@ -34,7 +34,7 @@ You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502
 
 [Adobe Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
 
-[How to create a custom multifield for a dialog](http://therealcq.blogspot.com/2013/01/how-to-create-custom-multifield.html)
+[How to create a custom multifield for a dialog] (http://therealcq.blogspot.com/2013/01/how-to-create-custom-multifield.html)
 
 # Use of ClientLibs
 
@@ -45,3 +45,7 @@ http://experiencedelivers.adobe.com/cemblog/en/experiencedelivers/2012/12/client
 http://dev.day.com/docs/en/cq/current/developing/clientlibs.html
 
 http://www.i-cubed.com/best-approaches-to-client-libraries-in-adobe-cq5-part-1/
+
+# Other
+
+[CQ5 ExtJS widgets API](http://dev.day.com/docs/en/cq/current/widgets-api/index.html)
