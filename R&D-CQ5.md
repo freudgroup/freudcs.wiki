@@ -34,6 +34,8 @@ You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502
 
 [Adobe Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
 
+[How to create a custom multifield for a dialog](http://therealcq.blogspot.com/2013/01/how-to-create-custom-multifield.html)
+
 # Use of ClientLibs
 
 Way to handle CSS and JS for a component or the entire project.
