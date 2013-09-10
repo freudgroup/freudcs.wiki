@@ -33,3 +33,5 @@ You can work with CRX (eclipse) or CRXDElite (web version, http://localhost:4502
 [Adobe tips & tricks] (http://helpx.adobe.com/adobe-cq/using/tips-tricks.html)
 
 [Adobe Best practices to create a component] (http://helpx.adobe.com/adobe-cq/using/best-practices-cq-component-design.html)
+
+[Explanation of clientlibs, way to handle css and js files for a component or project.](http://experiencedelivers.adobe.com/cemblog/en/experiencedelivers/2012/12/clientlibs-explained-by-example.html)
