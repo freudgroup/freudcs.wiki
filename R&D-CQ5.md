@@ -12,11 +12,14 @@ CQ5 is now called Adobe Experience Manager, [reference](http://en.wikipedia.org/
 
 # VLT
 
+
 [Installing VLT to your proyect](http://daycq.blogspot.com/2012/02/installing-filevault-vlt.html)
 * An article on [how to change your PATH](http://hathaway.cc/2008/06/how-to-edit-your-path-environment-variables-on-mac-os-x/)
 
 [How to use VLT](http://dev.day.com/docs/en/crx/current/how_to/how_to_use_the_vlttool.html)
 * To modify the mentioned svn:eol-style property go to `~/.subversion/config`
+
+To ignore .vlt files on subversion on Mac, go to `pico ~/.subversion/config` and uncomment/add/modify the line for `global-ignores = *.vlt`
 
 # Working enviorment
 
